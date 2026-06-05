@@ -62,6 +62,11 @@ export function Project() {
                         <td className="px-6 py-5">I forgor</td>
                         <td className="px-6 py-5">IDK</td>
                      </tr>
+                     <tr className="project-row">
+                        <td className="px-6 py-5">built a device that found the one piece</td>
+                        <td className="px-6 py-5">2367</td>
+                        <td className="px-6 py-5">PRO</td>
+                     </tr>
                   </tbody>
                </table>
             </div>
