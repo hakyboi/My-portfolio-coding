@@ -5,7 +5,7 @@ export function Project() {
          <div className="relative z-10">
             <h1 className="text-4xl font-semibold text-slate-100 mb-8">
                Projects
-            </h1>
+            </h1>      
             <div className="overflow-hidden rounded-[1.75rem] border border-white/10 shadow-xl backdrop-blur-xl">
                <table className="min-w-full table-fixed divide-y divide-slate-700 bg-slate-950/70 text-left text-sm text-slate-200">
                   <thead className="bg-slate-900/80 text-slate-100">
@@ -43,22 +43,23 @@ export function Project() {
                         <td className="px-6 py-5">Being cool</td>
                      </tr>
                      <tr className="project-row">
-                        <td className="px-6 py-5">Made Microsoft</td>
+                        <td className="px-6 py-5"><a href="https://www.microsoft.com" target="_blank" rel="noopener noreferrer">Made Microsoft</a></td>
                         <td className="px-6 py-5">April 4, 1975</td>
                         <td className="px-6 py-5">Was bored</td>
                      </tr>
                      <tr className="project-row">
-                        <td className="px-6 py-5">Made a calculator</td>
+                        <td className="px-6 py-5"><a href="https://calculator.com/" target="_blank" rel="noopener noreferrer">Made a cheating tool</a></td>
                         <td className="px-6 py-5">Long time ago</td>
                         <td className="px-6 py-5">Cheating tool</td>
                      </tr>
                      <tr className="project-row">
-                        <td className="px-6 py-5">Some goofy game</td>
+                        <td className="px-6 py-5"><a href="https://www.calculator.net/bmi-calculator.html" target="_blank" rel="noopener noreferrer">Some goofy game</a></td>
                         <td className="px-6 py-5">Long time ago</td>
                         <td className="px-6 py-5">IDK why</td>
                      </tr>
                      <tr className="project-row">
-                        <td className="px-6 py-5">Made a rip-off Cookie Clicker</td>
+                        <td className="px-6 py-5"><a href="https://super-tuff-monkeys.joshuaguan0909.workers.dev/" target="_blank" rel="noopener noreferrer">Made a rip-off Cookie Clicker</a></td>
+                        
                         <td className="px-6 py-5">I forgor</td>
                         <td className="px-6 py-5">IDK</td>
                      </tr>

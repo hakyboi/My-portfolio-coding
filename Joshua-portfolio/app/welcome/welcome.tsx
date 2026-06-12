@@ -1,5 +1,3 @@
-import logoDark from "./logo-dark.svg";
-import logoLight from "./logo-light.svg";
 export function Welcome() {
   return (
     <main className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900">
@@ -39,6 +37,12 @@ export function Welcome() {
               </div>
               <div className="bg-slate-700/50 border border-slate-600/50 rounded-xl p-4 hover:border-green-500/50 transition-colors">
                 <p className="text-gray-200 font-semibold">I pro</p>
+              </div>
+              <div className="bg-slate-700/50 border border-slate-600/50 rounded-xl p-4 hover:border-amber-500/50 transition-colors">
+                <p className="text-gray-200 font-semibold">Can afford ram</p>
+              </div>
+              <div className="bg-slate-700/50 border border-slate-600/50 rounded-xl p-4 hover:border-cyan-500/50 transition-colors">
+                <p className="text-gray-200 font-semibold">Has 5090</p>
               </div>
             </div>
           </div>
